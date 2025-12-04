@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"data","l":"DBConnect"},{"p":"servlet","l":"HomeServlet"},{"p":"model","l":"Product"},{"p":"dao","l":"ProductDAO"}];updateSearchResults();
